@@ -14,7 +14,7 @@ Mr. Rogers is an 11th grade American Literature teacher, and our robotics coach.
 
 ***Isaac Clapp***
 
-A junior, he is the co-team captain. He is fond of the Jackson Prep Cheerleaders. He is a Bass specialist; He plays the Bass Guitar, and is on the Drum line.  He also races R/c cars, and fixes Playstations
+A junior, he is the co-team captain. He is a Bass specialist; He plays the Bass Guitar, and is on the Drum line.  He also races R/c cars, and fixes Playstations
 
 ***Joshua Michael***
 
