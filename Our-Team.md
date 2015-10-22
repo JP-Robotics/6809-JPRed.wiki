@@ -14,11 +14,11 @@ Mr. Rogers is an 11th grade American Literature teacher, and our robotics coach.
 
 ***Isaac Clapp***
 
-A junior, he is the co-team captain. He is a Bass specialist; He plays the Bass Guitar, and is on the Drum line.  He also races R/c cars, and fixes Playstations
+A junior, he is the co-team captain. He is a Bass specialist; He plays the Bass Guitar, and is on the Drum line.  He also races R/c cars, and fixes Playstations. Isaac is another one of our Band-Robotics veterans.
 
 ***Joshua Michael***
 
-Joshua Michael is our team's videographer, builder, designer, and team cool guy. He is also a Junior and is a leading quad player in the Drumline
+Joshua Michael is our team's videographer, builder, designer, and team cool guy. He is also a Junior and is a leading quad player in the Drumline. (He is one of our Band-Robotics veterans)
 
 ***Christina Zheng***
 
@@ -27,19 +27,28 @@ Christina is a Senior one of our many programmers, and designers. p.s. Always co
 
 ***Victoria Maxwell***
 
+Victoria is a Sophomore is one of our many builders. This is Victoria's first year doing robotics. She hopes to be a successful driver for our team this year  
+
 ***Michael Batol***
 
 ***Olivia Baker***
 
 ***Clancy***
 
+Clancy is one of our Reveillon people that does robotics. She helps build and document our Robotics adventures.
+
 ***Bryan Sullivan***
+
+**August Ogle**
+
+August is a Senior, he does band (he plays the baritone and is the best at marching), he is also lonely has friends. He is another one of our precious builders on our team
 
 ***BLUE TEAM***
 
 ***Andrew Lott***
-
+Andrew is Blue team's co-captain and is a veteran at Robotics. Andrew has an abnormal obsession with pokemon, anime (Fullmetal alchemist:Brotherhood is his favorite). He is Blue-team's chief programmer. 
 ***Jack Huang***
+Jackie is Blue team's co-captain Jackie is one of our Band-Robotics veterans. He has done robotics for 3 years. Jackie is in the band and plays Trumpet and Trombone.
 
 ***Sahil Singh***
 
