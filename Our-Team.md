@@ -9,8 +9,11 @@
 Mr. Rogers is an 11th grade American Literature teacher, and our robotics coach.  Mr. Rogers is a seasoned veteran at coaching FLL teams in Japan but this is his first Year in FTC .  He lived in Japan for 10 years and taught English at Shibuya Makuhari.  Mr. Rogers is a native of Jackson and graduated from Murrah High School in 1988. He then went on to study at LSU and then Southern Miss graduating top of his class in World Literature. 
 
 ***RED TEAM(FTW)***
+
+
 ***Benjamin Wilkinson***
 
+hell
 
 ***Isaac Clapp***
 
@@ -47,6 +50,7 @@ August is a Senior, he does band (he plays the baritone and is the best at march
 
 ***Andrew Lott***
 Andrew is Blue team's co-captain and is a veteran at Robotics. Andrew has an abnormal obsession with pokemon, anime (Fullmetal alchemist:Brotherhood is his favorite). He is Blue-team's chief programmer. 
+
 ***Jack Huang***
 Jackie is Blue team's co-captain Jackie is one of our Band-Robotics veterans. He has done robotics for 3 years. Jackie is in the band and plays Trumpet and Trombone.
 
@@ -54,6 +58,7 @@ Jackie is Blue team's co-captain Jackie is one of our Band-Robotics veterans. He
 
 ***Thomas Kirby***
 
+Thomas Kirby is yet another band-robotics veteran. He plays the Trombone, and the Baritone. He is in community service club(and community service liason), french club, and the chess club. He is one of the blue team builder. 
 ***Leah Thomas***
 
 ***David Banks***
@@ -67,5 +72,4 @@ Jackie is Blue team's co-captain Jackie is one of our Band-Robotics veterans. He
 ***Abi Burton***
 
 ***Hannah O'Bryan***
-
 
