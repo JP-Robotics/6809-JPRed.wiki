@@ -13,7 +13,8 @@ Mr. Rogers is an 11th grade American Literature teacher, and our robotics coach.
 
 ***Benjamin Wilkinson***
 
-hell
+Benjamin is a senior he is a team co-captain and chief programmer. He enjoys playing ultimate frisbee with his church youth group. He claims he has no fashion sense as he wears the things in his yellow gym shorts any shirt on the top of his drawer.
+he has a big interest in programming and took a 3D modeling class (Dual enrollment introduction to Engineering) enjoys playing the Legend of Zelda.
 
 ***Isaac Clapp***
 
@@ -59,6 +60,7 @@ Jackie is Blue team's co-captain Jackie is one of our Band-Robotics veterans. He
 ***Thomas Kirby***
 
 Thomas Kirby is yet another band-robotics veteran. He plays the Trombone, and the Baritone. He is in community service club(and community service liason), french club, and the chess club. He is one of the blue team builder. 
+
 ***Leah Thomas***
 
 ***David Banks***
@@ -72,4 +74,6 @@ Thomas Kirby is yet another band-robotics veteran. He plays the Trombone, and th
 ***Abi Burton***
 
 ***Hannah O'Bryan***
+
+Hannah is a sophomore she is on the equestrian team and owns her own horse, she is in band and plays the piano and the trumpet. she is another builder/callaboration team for Mississippi School for the deaf.
 
